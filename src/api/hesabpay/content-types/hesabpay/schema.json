@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "hesabpays",
+  "info": {
+    "singularName": "hesabpay",
+    "pluralName": "hesabpays",
+    "displayName": "HesabPay"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "order_id": { "type": "string", "required": true },
+    "amount": { "type": "decimal", "required": true },
+    "description": { "type": "string" },
+    "customer_email": { "type": "string" },
+    "transaction_id": { "type": "string" },
+    "status": { "type": "string" }
+  }
+}
